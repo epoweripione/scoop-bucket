@@ -1,12 +1,12 @@
 {
-    "version": "158.0.8127.41",
+    "version": "159.0.8154.74",
     "description": "Chromium fork for linux named after radioactive element No. 90.",
     "license": "GNU General Public License v3.0",
     "homepage": "https://alex313031.blogspot.com/",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gz83/thorium/releases/download/M158.0.8127.41/thorium-browser_158.0.8127.41_SSE3.zip",
-            "hash": "0345d0efbe5ce07a1117433c5724dd9e64b2a51221265ed342bdc9eec9c30cd4"
+            "url": "https://github.com/gz83/thorium/releases/download/M159.0.8154.74/thorium-browser_159.0.8154.74_SSE3.zip",
+            "hash": "6e72f8d65e85c45a05c2a2475328b9c5c989ea85b543f655ffcc148b444f648e"
         }
     },
     "bin": [
