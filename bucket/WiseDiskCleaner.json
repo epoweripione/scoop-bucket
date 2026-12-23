@@ -7,7 +7,7 @@
         "64bit": {
             "url": "https://downloads.wisecleaner.com/soft/WDCFree_12.0.2.964.zip",
             "hash": "fd02133e76371c9e92cec01820f70f8a1794efba9156f02ce8e945f6f83a3e14",
-            "extract_dir": "WDCFree_12.0.2.964\\WDCFree_12.0.2.964(x64)"
+            "extract_dir": "WDCFree_12.0.2.964"
         }
     },
     "bin": "WiseDiskCleaner.exe",
